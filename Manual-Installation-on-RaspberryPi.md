@@ -31,6 +31,6 @@ DECODER_QUEUE = {
 }
 ```
 
-by this setting, a raspberry pi4 unit can run 14 channels simultaneous and keep the cpu at 70%.
+by this setting, a raspberry pi4 unit can run 14 channels simultaneously and keep the cpu at 50-70%.
 
 have fun
