@@ -6,7 +6,7 @@ sudo apt update && apt upgrade -y
 sudo apt install python3-requests python3-numpy python3-colorlog
 ```
 
-## 2. Install wsjtx
+## 3. Install wsjtx
 
 ```
 sudo apt install libgfortran5 libqt5widgets5 libqt5network5 \`
@@ -19,7 +19,7 @@ sudo dpkg -i wsjtx_2.3.0_armhf.deb
 
 ```
 
-## Settings of DigiSkimmer
+## 4. Settings of DigiSkimmer
 ```python
 
 # use memdisk to SAVE your SD card
