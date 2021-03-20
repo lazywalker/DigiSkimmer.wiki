@@ -27,10 +27,10 @@ TMP_PATH = '/dev/shm/digiskr'
 
 DECODER_QUEUE = {
     'maxsize': 300,
-    'workers': 1
+    'workers': 2
 }
 ```
 
-by this setting, a raspberry pi4 unit can run 14 channels simultaneous and keep the cpu below 50%.
+by this setting, a raspberry pi4 unit can run 14 channels simultaneous and keep the cpu at 70%.
 
 have fun
