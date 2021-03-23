@@ -19,11 +19,14 @@ sudo dpkg -i wsjtx_2.3.0_armhf.deb
 
 ```
 
-## 4. Settings of DigiSkimmer
-```python
+## 4. Use ramdisk as temporary directory to save SD card
+```
+sudo echo "tmpfs /tmp/digiskr tmpfs defaults,noatime,nosuid,size=300m    0 0" >> /etc/fstab
+```
 
-# use memdisk to SAVE your SD card
-TMP_PATH = '/dev/shm/digiskr'
+## 5. Settings of DigiSkimmer
+```python
+TMP_PATH = '/tmp/digiskr'
 
 DECODER_QUEUE = {
     'maxsize': 300,
